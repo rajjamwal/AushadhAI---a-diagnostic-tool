@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>औषधAI फार्मेसी प्रबंधन</title>
+  <style>
+    .drone-orders {
+      margin: 20px;
+      padding: 15px;
+      background: #f8f9fa;
+    }
+    
+    .order-card {
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>फार्मेसी डैशबोर्ड</h1>
+    
+    <div class="drone-orders">
+      <h2>सक्रिय ड्रोन डिलीवरी</h2>
+      <div id="orders-list">
+        <!-- Orders will be populated dynamically -->
+      </div>
+    </div>
+
+    <div class="medication-database">
+      <h2>सभी उपयोगकर्ता दवाई रिकॉर्ड</h2>
+      <table id="medication-table">
+        <thead>
+          <tr>
+            <th>मरीज नाम</th>
+            <th>दवाई</th>
+            <th>डिलीवरी स्थिति</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Data will be populated dynamically -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    // WebSocket connection for real-time updates
+    const ws = new WebSocket('ws://localhost:5000/ws');
+    
+    ws.onmessage = function(event) {
+      const order = JSON.parse(event.data);
+      addNewOrder(order);
+      updateMedicationTable(order);
+    };
+
+    function addNewOrder(order) {
+      const ordersList = document.getElementById('orders-list');
+      const orderCard = document.createElement('div');
+      orderCard.className = 'order-card';
+      orderCard.innerHTML = `
+        <p><strong>मरीज:</strong> ${order.patient_name}</p>
+        <p><strong>दवाई:</strong> ${order.medicine}</p>
+        <p><strong>पता:</strong> ${order.address}</p>
+        <button onclick="dispatchDrone('${order.case_id}')">ड्रोन भेजें</button>
+      `;
+      ordersList.appendChild(orderCard);
+    }
+
+    function dispatchDrone(caseId) {
+      // Implement drone dispatch logic
+      alert(`ड्रोन ${caseId} के लिए रवाना किया गया!`);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1214 @@
+[
+    {
+        "case_id": "CASE_20250314114732",
+        "patient_name": "raj",
+        "created_at": "2025-03-14 11:47:32",
+        "symptom_data": {
+            "confidence": 96.73278331756592,
+            "inputs": {
+                "Age": 56,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 97.75548577308655,
+            "image_path": "uploads/9.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "yhjj",
+        "doctor_validation": {
+            "confirmed_disease": "flu",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "ok",
+            "doctor_notes": "oks"
+        },
+        "validated_at": "2025-03-14 20:03:31"
+    },
+    {
+        "case_id": "CASE_20250314135323",
+        "patient_name": "hardik",
+        "created_at": "2025-03-14 13:53:23",
+        "symptom_data": {
+            "confidence": 93.77068281173706,
+            "inputs": {
+                "Age": 67,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 96.75215482711792,
+            "image_path": "uploads/11.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "hello",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250314141657",
+        "patient_name": "Sheetal",
+        "created_at": "2025-03-14 14:16:57",
+        "symptom_data": {
+            "confidence": 97.63777256011963,
+            "inputs": {
+                "Age": 34,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "isko khansi bahut hai",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250314142700",
+        "patient_name": "shave",
+        "created_at": "2025-03-14 14:27:00",
+        "symptom_data": {
+            "confidence": 99.77784752845764,
+            "inputs": {
+                "Age": 34,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": 1,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Flu [ Oseltamivir, Paracetamol]"
+        },
+        "image_data": {},
+        "notes": "nothing",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250314211113",
+        "aadhaar_id": "205084479489",
+        "patient_name": "raj",
+        "created_at": "2025-03-14 21:11:13",
+        "symptom_data": {
+            "confidence": 92.34260320663452,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 97.60642051696777,
+            "image_path": "uploads/6.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "he is facing some issues",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "he is ok",
+            "doctor_notes": "no problem"
+        },
+        "validated_at": "2025-03-14 21:16:19"
+    },
+    {
+        "case_id": "CASE_20250314225617",
+        "aadhaar_id": "205084479489",
+        "patient_name": "shanvi",
+        "created_at": "2025-03-14 22:56:17",
+        "symptom_data": {
+            "confidence": 99.8196542263031,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": 1,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Flu [ Oseltamivir, Paracetamol]"
+        },
+        "image_data": {
+            "confidence": 98.02029132843018,
+            "image_path": "uploads/10.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "she is ill .",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "she is ok ",
+            "doctor_notes": "alright, we will meet soon"
+        },
+        "validated_at": "2025-03-14 22:57:30"
+    },
+    {
+        "case_id": "CASE_20250315143630",
+        "aadhaar_id": "205084479489",
+        "patient_name": "Raj Jamwal",
+        "created_at": "2025-03-15 14:36:30",
+        "symptom_data": {
+            "confidence": 99.99465942382812,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "High",
+                "Cholesterol_Level": "High",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Hypertension [ Amlodipine, Lisinopril]"
+        },
+        "image_data": {
+            "confidence": 0.029662801534868777,
+            "image_path": "uploads/4.jpg",
+            "original_prediction": "benign",
+            "severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)"
+        },
+        "notes": "he is facing hypertension",
+        "doctor_validation": {
+            "confirmed_disease": "hypertension",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "give him paracetamol , other antibiotics as in prediction , its okay.",
+            "doctor_notes": "good to go"
+        },
+        "validated_at": "2025-03-15 14:38:03"
+    },
+    {
+        "case_id": "CASE_20250315215713",
+        "aadhaar_id": "123456789876",
+        "patient_name": "sheetal",
+        "created_at": "2025-03-15 21:57:13",
+        "symptom_data": {
+            "confidence": 93.1364357471466,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 97.60642051696777,
+            "image_path": "uploads/6.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "she may have a severe skin lession",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "she is ok"
+        },
+        "validated_at": "2025-03-15 21:58:16"
+    },
+    {
+        "case_id": "CASE_20250315221932",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Sheetal",
+        "created_at": "2025-03-15 22:19:32",
+        "symptom_data": {
+            "confidence": 93.1364357471466,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "she is facing some issues with skin , it looks severe",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "she is ok , just small med needed"
+        },
+        "validated_at": "2025-03-15 22:20:23"
+    },
+    {
+        "case_id": "CASE_20250316145115",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Sheetal",
+        "created_at": "2025-03-16 14:51:15",
+        "symptom_data": {
+            "confidence": 93.1364357471466,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 96.75215482711792,
+            "image_path": "uploads/11.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "she is facing issue with skin , its seems severe",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "he is fine , he just needs some selfcare"
+        },
+        "validated_at": "2025-03-19 20:49:28"
+    },
+    {
+        "case_id": "CASE_20250316151915",
+        "aadhaar_id": "205084479489",
+        "patient_name": "raj",
+        "created_at": "2025-03-16 15:19:15",
+        "symptom_data": {
+            "confidence": 99.94833469390869,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 1,
+                "Difficulty_in_Breathing": 1,
+                "Fatigue": 1,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Asthma [ Albuterol, Budesonide]"
+        },
+        "image_data": {
+            "confidence": 96.75215482711792,
+            "image_path": "uploads/11.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "check hi skin session image and medication confirmation",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "he is fine"
+        },
+        "validated_at": "2025-03-16 15:20:31"
+    },
+    {
+        "case_id": "CASE_20250317135111",
+        "aadhaar_id": "205084479489",
+        "patient_name": "Deepak Thakur",
+        "created_at": "2025-03-17 13:51:11",
+        "symptom_data": {
+            "confidence": 99.8196542263031,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": 1,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Flu [ Oseltamivir, Paracetamol]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "it seems like he is facing issue with his skin and they see malignant",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "dispersion",
+            "doctor_notes": "he is ok"
+        },
+        "validated_at": "2025-03-17 13:51:51"
+    },
+    {
+        "case_id": "CASE_20250317223940",
+        "aadhaar_id": "205084479489",
+        "patient_name": "Atul",
+        "created_at": "2025-03-17 22:39:40",
+        "symptom_data": {
+            "confidence": 99.99290704727173,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "High",
+                "Cholesterol_Level": "High",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Hypertension [ Amlodipine, Lisinopril]"
+        },
+        "image_data": {
+            "confidence": 94.40988898277283,
+            "image_path": "uploads/12.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "it seems like the skin is facing some issues and seems severe",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "davai",
+            "doctor_notes": "he is ok and nothing needed"
+        },
+        "validated_at": "2025-03-17 22:41:09"
+    },
+    {
+        "case_id": "CASE_20250317230041",
+        "aadhaar_id": "123456789876",
+        "patient_name": "raj",
+        "created_at": "2025-03-17 23:00:41",
+        "symptom_data": {
+            "confidence": 99.99290704727173,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "High",
+                "Cholesterol_Level": "High",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Hypertension [ Amlodipine, Lisinopril]"
+        },
+        "image_data": {
+            "confidence": 97.75548577308655,
+            "image_path": "uploads/9.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "it seems like he is facing some issues with his skin ",
+        "doctor_validation": {
+            "confirmed_disease": "normal",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "davai",
+            "doctor_notes": "he is ok"
+        },
+        "validated_at": "2025-03-17 23:02:07"
+    },
+    {
+        "case_id": "CASE_20250319194552",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Rahul",
+        "created_at": "2025-03-19 19:45:52",
+        "symptom_data": {
+            "confidence": 92.93181896209717,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Gender": "Male",
+                "Temperature": 90.0
+            },
+            "prediction": "Cough Infection [Dextromethorphan, Guaifenesin]"
+        },
+        "image_data": {
+            "confidence": 0.029662801534868777,
+            "image_path": "uploads/4.jpg",
+            "original_prediction": "benign",
+            "severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)"
+        },
+        "notes": "he is facing some issue",
+        "doctor_validation": {
+            "confirmed_disease": "no problem",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "no issue"
+        },
+        "validated_at": "2025-03-19 19:47:01"
+    },
+    {
+        "case_id": "CASE_20250320115845",
+        "aadhaar_id": "624518809486",
+        "patient_name": "shanvi",
+        "created_at": "2025-03-20 11:58:45",
+        "symptom_data": {
+            "confidence": 98.31591844558716,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "High",
+                "Cholesterol_Level": "High",
+                "Common_Cold": 0,
+                "Cough": "0",
+                "Difficulty_in_Breathing": 1,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 98.0
+            },
+            "prediction": "Asthma [Albuterol, Budesonide]"
+        },
+        "image_data": {
+            "confidence": 97.75548577308655,
+            "image_path": "uploads/9.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "check if she is ok",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250322115404",
+        "aadhaar_id": "205084479489",
+        "patient_name": "Atul Sharma",
+        "created_at": "2025-03-22 11:54:04",
+        "symptom_data": {
+            "confidence": 79.74845170974731,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 1,
+                "Fatigue": 1,
+                "Gender": "Male",
+                "Temperature": 98.0
+            },
+            "prediction": "Asthma [Inhaler, Bronchodilator]"
+        },
+        "image_data": {},
+        "notes": "it seems, he is facing difficulty in breathing",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250324210839",
+        "aadhaar_id": "205084479489",
+        "patient_name": "Mitesh",
+        "created_at": "2025-03-24 21:08:39",
+        "symptom_data": {
+            "confidence": 90.38732647895813,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 1,
+                "Blood_Pressure": "High",
+                "Cholesterol_Level": "High",
+                "Common_Cold": 1,
+                "Cough": "2",
+                "Difficulty_in_Breathing": 1,
+                "Fatigue": 1,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Normal"
+        },
+        "image_data": {
+            "confidence": 0.061541463946923614,
+            "image_path": "uploads/17.jpg",
+            "original_prediction": "benign",
+            "severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)"
+        },
+        "notes": "its seems like , he is facing some severe issues",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "he is ok , he just needs some rest"
+        },
+        "validated_at": "2025-03-24 21:12:58"
+    },
+    {
+        "case_id": "CASE_20250328165103",
+        "aadhaar_id": "205084479489",
+        "patient_name": "ASHU",
+        "created_at": "2025-03-28 16:51:03",
+        "symptom_data": {
+            "confidence": 98.22921752929688,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 1,
+                "Blood_Pressure": "High",
+                "Cholesterol_Level": "High",
+                "Common_Cold": 0,
+                "Cough": "0",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 98.0
+            },
+            "prediction": "Hypertension [Amlodipine, Losartan]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "it seems his skin is severe",
+        "doctor_validation": {
+            "confirmed_disease": "hypertension",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "asprin",
+            "doctor_notes": "his skin is ok , just give  me. mild medicine "
+        },
+        "validated_at": "2025-03-28 16:52:32"
+    },
+    {
+        "case_id": "CASE_20250330091915",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Aditya",
+        "created_at": "2025-03-30 09:19:15",
+        "symptom_data": {
+            "confidence": 57.57027864456177,
+            "inputs": {
+                "Age": 30,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "he is having pain in his body too",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250330123026",
+        "aadhaar_id": "205084479489",
+        "patient_name": "hardik",
+        "created_at": "2025-03-30 12:30:26",
+        "symptom_data": {
+            "confidence": 63.86901140213013,
+            "inputs": {
+                "Age": 19,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "2",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Gender": "Male",
+                "Temperature": 100.0
+            },
+            "prediction": "Normal"
+        },
+        "image_data": {
+            "confidence": 91.93286299705505,
+            "image_path": "uploads/5.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "he is not normal",
+        "doctor_validation": {
+            "confirmed_disease": "cough infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "nemoclide",
+            "doctor_notes": "be safe "
+        },
+        "validated_at": "2025-03-30 12:31:15"
+    },
+    {
+        "case_id": "CASE_20250330182727",
+        "aadhaar_id": "123456789876",
+        "patient_name": "hardik",
+        "created_at": "2025-03-30 18:27:27",
+        "symptom_data": {
+            "confidence": 57.57027864456177,
+            "inputs": {
+                "Age": 30,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "\u0907\u0938\u0938\u0947 \u0924\u0915\u093c\u0932\u0940\u092b\u093c \u0906 \u0930\u0939\u0940 \u0939\u0948 \u0938\u093e\u0901\u0938 \u0932\u0947\u0928\u0947 \u092e\u0947\u0902 \u0914\u0930 \u0907\u0938\u0915\u094b \u092c\u0949\u0921\u0940 \u092e\u0947\u0902 \u092a\u0947\u0928 \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "small infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "just give him mild medication as recommended by system ",
+            "doctor_notes": "if he is unsure direct him to nearby hospital"
+        },
+        "validated_at": "2025-03-30 18:28:51"
+    },
+    {
+        "case_id": "CASE_20250402104710",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Vanshika",
+        "created_at": "2025-04-02 10:47:10",
+        "symptom_data": {
+            "confidence": 58.49318504333496,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "\u0907\u0938\u0947 \u0938\u0930 \u092e\u0947\u0902 \u0926\u0930\u094d\u0926 \u0939\u0948 \u0907\u0938\u0947 \u0916\u093e\u0901\u0938\u0940 \u092d\u0940 \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "just give her rest"
+        },
+        "validated_at": "2025-04-02 10:48:07"
+    },
+    {
+        "case_id": "CASE_20250402110607",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Abhay",
+        "created_at": "2025-04-02 11:06:07",
+        "symptom_data": {
+            "confidence": 58.49318504333496,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "\u0938\u0930\u094d\u0935\u0947 \u0921\u0930\u0924\u0947 \u0939\u0948 \u0914\u0930 \u0916\u093e\u0901\u0938\u0940 \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "aspirin",
+            "doctor_notes": "he is ok ,just give him rest"
+        },
+        "validated_at": "2025-04-02 11:06:50"
+    },
+    {
+        "case_id": "CASE_20250402111633",
+        "aadhaar_id": "123456789876",
+        "patient_name": "raj",
+        "created_at": "2025-04-02 11:16:33",
+        "symptom_data": {
+            "confidence": 58.49318504333496,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "\u092e\u0941\u091d\u0947 \u0916\u093e\u0901\u0938\u0940 \u0939\u0948 \u0914\u0930 \u091c\u0941\u0916\u093e\u092e \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "just give him rest"
+        },
+        "validated_at": "2025-04-02 11:17:30"
+    },
+    {
+        "case_id": "CASE_20250402114622",
+        "aadhaar_id": "123456789876",
+        "patient_name": "raj",
+        "created_at": "2025-04-02 11:46:22",
+        "symptom_data": {
+            "confidence": 84.27180051803589,
+            "inputs": {
+                "Age": 30,
+                "Bloating": 1,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 1,
+                "Fatigue": 1,
+                "Gender": "Male",
+                "Temperature": 98.6
+            },
+            "prediction": "Asthma [Inhaler, Bronchodilator]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "he is ok just give him rest"
+        },
+        "validated_at": "2025-04-02 11:47:12"
+    },
+    {
+        "case_id": "CASE_20250402115828",
+        "aadhaar_id": "205084479489",
+        "patient_name": "raj",
+        "created_at": "2025-04-02 11:58:28",
+        "symptom_data": {
+            "confidence": 58.49318504333496,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "rest preferred"
+        },
+        "validated_at": "2025-04-02 11:59:10"
+    },
+    {
+        "case_id": "CASE_20250402121245",
+        "aadhaar_id": "205012345678",
+        "patient_name": "raj",
+        "created_at": "2025-04-02 12:12:45",
+        "symptom_data": {
+            "confidence": 58.49318504333496,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "\u0916\u093e\u0901\u0938\u0940 \u0939\u0948 \u0914\u0930 \u091c\u0941\u0916\u093e\u092e \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "he is safe"
+        },
+        "validated_at": "2025-04-02 12:14:31"
+    },
+    {
+        "case_id": "CASE_20250402122024",
+        "aadhaar_id": "205012345678",
+        "patient_name": "raj",
+        "created_at": "2025-04-02 12:20:24",
+        "symptom_data": {
+            "confidence": 58.49318504333496,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "\u0926\u093f\u0916\u093e\u0924\u0940 \u0939\u0948 \u091c\u0941\u0916\u093e\u092e \u0939\u0948 \u0914\u0930 \u0938\u0930 \u092e\u0947\u0902 \u0926\u0930\u094d\u0926 \u0939\u0948",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250403150808",
+        "aadhaar_id": "123456789876",
+        "patient_name": "raj",
+        "created_at": "2025-04-03 15:08:08",
+        "symptom_data": {
+            "confidence": 97.16524481773376,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Normal"
+        },
+        "image_data": {},
+        "notes": "",
+        "doctor_validation": {
+            "confirmed_disease": "infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "antiseptic",
+            "doctor_notes": "dont touch your wound"
+        },
+        "validated_at": "2025-04-17 22:15:14"
+    },
+    {
+        "case_id": "CASE_20250405125110",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Ishita",
+        "created_at": "2025-04-05 12:51:10",
+        "symptom_data": {
+            "confidence": 72.29719161987305,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 1,
+                "Blood_Pressure": "Low",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 1,
+                "Fatigue": 1,
+                "Gender": "Female",
+                "Temperature": 98.6
+            },
+            "prediction": "Normal"
+        },
+        "image_data": {},
+        "notes": "she is facing illness , weakness",
+        "doctor_validation": {
+            "confirmed_disease": "cold",
+            "confirmed_severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)",
+            "treatment_recommendation": "aspirin",
+            "doctor_notes": "keep warm"
+        },
+        "validated_at": "2025-04-17 22:14:17"
+    },
+    {
+        "case_id": "CASE_20250426205212",
+        "aadhaar_id": "123456789876",
+        "patient_name": "avdesh ",
+        "created_at": "2025-04-26 20:52:12",
+        "symptom_data": {
+            "confidence": 79.25646305084229,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {},
+        "notes": "\u092e\u0941\u091d\u0947 \u0916\u093e\u0901\u0938\u0940 \u0939\u0948 \u0914\u0930 \u0938\u0930 \u092e\u0947\u0902 \u0926\u0930\u094d\u0926 \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "cough infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "he is fine just give him rest"
+        },
+        "validated_at": "2025-04-26 20:54:21"
+    },
+    {
+        "case_id": "CASE_20250516072454",
+        "aadhaar_id": "123456789876",
+        "patient_name": "udit",
+        "created_at": "2025-05-16 07:24:54",
+        "symptom_data": {
+            "confidence": 77.2318184375763,
+            "inputs": {
+                "Age": 30,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {},
+        "notes": "",
+        "doctor_validation": {
+            "confirmed_disease": "cough infection",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "cold",
+            "doctor_notes": "staysafe "
+        },
+        "validated_at": "2025-05-16 07:26:37"
+    },
+    {
+        "case_id": "CASE_20250607221831",
+        "aadhaar_id": "123456789876",
+        "patient_name": "jugal Kishore",
+        "created_at": "2025-06-07 22:18:31",
+        "symptom_data": {
+            "confidence": 79.25646305084229,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {},
+        "notes": "\u0907\u0938\u0947 \u0938\u0930 \u092e\u0947\u0902 \u0926\u0930\u094d\u0926 \u0939\u0948 \u0914\u0930 \u091c\u094b \u0916\u093e\u0928\u093e \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "cough infection",
+            "confirmed_severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)",
+            "treatment_recommendation": "paracetamol , cough syrup",
+            "doctor_notes": "get well soon"
+        },
+        "validated_at": "2025-06-07 22:19:43"
+    },
+    {
+        "case_id": "CASE_20250610215231",
+        "aadhaar_id": "123456789876",
+        "patient_name": "Atul Jamwal",
+        "created_at": "2025-06-10 21:52:31",
+        "symptom_data": {
+            "confidence": 79.25646305084229,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {},
+        "notes": "\u092e\u0941\u091d\u0947 \u0916\u093e\u0901\u0938\u0940 \u0939\u0948 \u0914\u0930 \u091c\u0941\u0916\u093e\u092e \u0939\u0948",
+        "doctor_validation": {
+            "confirmed_disease": "cough infection ",
+            "confirmed_severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": "get well soon"
+        },
+        "validated_at": "2025-06-10 21:53:46"
+    },
+    {
+        "case_id": "CASE_20250613164700",
+        "aadhaar_id": "205012345678",
+        "patient_name": "raj Jamwal",
+        "created_at": "2025-06-13 16:47:00",
+        "symptom_data": {
+            "confidence": 79.25646305084229,
+            "inputs": {
+                "Age": 20,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": "1",
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Gender": "Male",
+                "Temperature": 102.0
+            },
+            "prediction": "Cough Infection [Cough Syrup, Antibiotic]"
+        },
+        "image_data": {},
+        "notes": "",
+        "doctor_validation": {
+            "confirmed_disease": "cough infection",
+            "confirmed_severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)",
+            "treatment_recommendation": "paracetamol",
+            "doctor_notes": ""
+        },
+        "validated_at": "2025-06-13 16:47:54"
+    }
+]

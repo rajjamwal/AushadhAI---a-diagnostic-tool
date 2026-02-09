@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>दवाई ऑर्डर</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      color: #2c3e50;
+      text-align: center;
+    }
+    .order-details, .payment-section, .delivery-section {
+      margin-bottom: 20px;
+    }
+    .payment-section {
+      background: #f8fff0;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    #gpay-button {
+      background: #4285f4;
+      color: white;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 15px;
+      width: 100%;
+    }
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+      margin-top: 10px;
+    }
+    button {
+      background: #2c3e50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 10px;
+      width: 100%;
+    }
+    button:hover {
+      background: #34495e;
+    }
+    .confirmation-message {
+      display: none;
+      text-align: center;
+      margin-top: 20px;
+      color: #27ae60;
+      font-weight: bold;
+    }
+  </style>
+  <script src="https://pay.google.com/gp/p/js/pay.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>औषधAI फार्मेसी</h1>
+    
+    <div class="order-details">
+      <h2>ऑर्डर विवरण</h2>
+      <p><strong>मरीज का नाम:</strong> {{ case.patient_name }}</p>
+      <p><strong>दवाई:</strong> {{ case.doctor_validation.treatment_recommendation }}</p>
+      <p><strong>मामला ID:</strong> {{ case.case_id }}</p>
+    </div>
+
+    <div class="payment-section">
+      <h3>भुगतान विकल्प</h3>
+      <button id="gpay-button">Google Pay के साथ भुगतान करें</button>
+    </div>
+
+    <div class="delivery-section">
+      <h3>ड्रोन डिलीवरी</h3>
+      <label>डिलीवरी पता:</label>
+      <textarea id="delivery-address" rows="4" required></textarea>
+      
+      <button onclick="confirmDroneDelivery()">ऑर्डर कन्फर्म करें</button>
+    </div>
+
+    <div class="confirmation-message" id="confirmation-message">
+      आपकी दवाइयाँ रास्ते में हैं!
+    </div>
+  </div>
+
+  <script>
+    // Google Pay integration
+    const paymentRequest = {
+      apiVersion: 2,
+      apiVersionMinor: 0,
+      allowedPaymentMethods: [{
+        type: 'CARD',
+        parameters: {
+          allowedAuthMethods: ['PAN_ONLY', 'CRYPTOGRAM_3DS'],
+          allowedCardNetworks: ['AMEX', 'DISCOVER', 'MASTERCARD', 'VISA']
+        }
+      }]
+    };
+
+    const paymentsClient = new google.payments.api.PaymentsClient({environment: 'TEST'});
+
+    paymentsClient.loadPaymentData(paymentRequest)
+      .then(paymentData => {
+        console.log('Payment successful:', paymentData);
+      })
+      .catch(err => {
+        console.error('Payment failed:', err);
+      });
+
+    // Drone delivery notification
+ function confirmDroneDelivery() {
+  const address = document.getElementById('delivery-address').value;
+  
+  // Send notification to pharmacy app
+  fetch('/send_drone_notification', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      case_id: '{{ case.case_id }}',
+      patient_name: '{{ case.patient_name }}',
+      address: address,
+      medicine: '{{ case.doctor_validation.treatment_recommendation }}',
+      status: 'Pending'  // Add status field
+    })
+  })
+  .then(response => {
+    document.getElementById('confirmation-message').style.display = 'block';
+  })
+  .catch(error => console.error('Error:', error));
+}
+  </script>
+</body>
+</html>

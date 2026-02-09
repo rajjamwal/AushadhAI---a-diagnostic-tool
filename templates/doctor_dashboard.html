@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>डॉक्टर डैशबोर्ड</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f0f4f8;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 20px 0;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      margin-bottom: 20px;
+      font-size: 2.5em;
+      padding: 15px;
+      background: linear-gradient(to right, #3498db, #2980b9);
+      border-radius: 8px;
+    }
+
+    .case-list {
+      margin-top: 20px;
+    }
+
+    .case-card {
+      padding: 15px;
+      margin-bottom: 10px;
+      background: #f8f9fa;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .case-card h3 {
+      margin: 0 0 10px 0;
+      color: #2980b9;
+    }
+
+    .case-meta {
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    .nav-links {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      margin: 0 10px;
+      color: #3498db;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>डॉक्टर डैशबोर्ड</h1>
+    <div class="nav-links">
+      <a href="/doctor_dashboard">लंबित मामले</a>
+      <a href="/analytics">विश्लेषण</a>
+      <a href="/logout">लॉग आउट</a>
+    </div>
+
+    {% if cases %}
+      <div class="case-list">
+        {% for case in cases %}
+          <div class="case-card">
+            <h3>{{ case.patient_name }} - {{ case.case_id }}</h3>
+            <div class="case-meta">
+              Created: {{ case.created_at }}<br>
+              Symptoms Predicted: {{ case.symptom_data.prediction }}<br>
+              Image Severity: {{ case.image_data.severity if case.image_data else 'N/A' }}
+            </div>
+            <a href="/case_detail/{{ case.case_id }}">विवरण देखें</a>
+          </div>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="result">कोई लंबित मामले नहीं हैं</div>
+    {% endif %}
+  </div>
+</body>
+</html>

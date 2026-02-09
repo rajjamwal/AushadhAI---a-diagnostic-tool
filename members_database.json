@@ -1,0 +1,39 @@
+[
+    {
+        "aadhaar_id": "aadhaar_id",
+        "registered_at": "2025-03-14 19:35:00",
+        "cases": []
+    },
+    {
+        "aadhaar_id": "205084479489",
+        "name": "Raj Jamwal",
+        "age": "19",
+        "gender": "Male",
+        "registered_at": "2025-03-14 20:50:16",
+        "cases": []
+    },
+    {
+        "aadhaar_id": "123456789876",
+        "name": "Sheetal",
+        "age": "20",
+        "gender": "Female",
+        "registered_at": "2025-03-15 21:56:26",
+        "cases": []
+    },
+    {
+        "aadhaar_id": "624518809486",
+        "name": "Shanvi",
+        "age": "19",
+        "gender": "Female",
+        "registered_at": "2025-03-20 11:55:55",
+        "cases": []
+    },
+    {
+        "aadhaar_id": "205012345678",
+        "name": "Arpit",
+        "age": "20",
+        "gender": "Male",
+        "registered_at": "2025-04-02 12:03:26",
+        "cases": []
+    }
+]

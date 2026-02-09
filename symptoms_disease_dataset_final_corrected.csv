@@ -1,0 +1,301 @@
+Gender,Fatigue,Common_Cold,Blood_Pressure,Cholesterol_Level,Difficulty_in_Breathing,Age,Cough,Bloating,Temperature,Disease
+Female,0,1,Low,Normal,0,22,Wet Cough,1,100,Normal
+Male,0,1,High,Normal,0,73,No Cough,0,104,Normal
+Female,1,1,High,High,0,36,Dry Cough,0,99,Normal
+Male,1,1,Normal,High,1,45,Wet Cough,1,99,Normal
+Female,1,1,High,Normal,1,73,No Cough,0,100,Normal
+Female,1,0,High,High,1,51,Dry Cough,1,96,Normal
+Male,1,0,Low,Normal,1,31,Wet Cough,1,98,Normal
+Female,0,1,Normal,Normal,0,65,No Cough,0,100,Normal
+Female,0,0,Normal,Normal,0,10,Wet Cough,1,102,Normal
+Male,0,1,Normal,Normal,0,49,Wet Cough,0,101,Normal
+Male,0,1,High,High,1,11,Dry Cough,0,98,Normal
+Female,0,0,Normal,Normal,0,68,Dry Cough,1,102,Normal
+Female,0,1,Low,Normal,1,16,No Cough,1,104,Normal
+Female,0,1,Low,High,1,54,No Cough,0,101,Normal
+Female,0,1,High,Normal,1,16,No Cough,1,99,Normal
+Male,1,1,High,High,0,10,Wet Cough,1,104,Normal
+Male,1,1,Normal,Normal,0,52,Dry Cough,0,99,Normal
+Female,0,1,Low,High,0,37,Dry Cough,0,103,Normal
+Male,0,0,High,High,0,63,Wet Cough,0,101,Normal
+Male,0,0,Normal,High,0,68,No Cough,1,99,Normal
+Male,0,0,Low,High,0,20,Wet Cough,1,98,Normal
+Female,0,1,High,Normal,1,26,No Cough,0,104,Normal
+Male,0,1,High,High,1,41,Wet Cough,0,101,Normal
+Female,0,0,Low,Normal,1,13,No Cough,0,96,Normal
+Male,0,1,High,High,0,56,Wet Cough,1,98,Normal
+Female,0,1,Normal,High,1,44,Dry Cough,0,99,Normal
+Male,0,0,High,High,1,36,Dry Cough,0,102,Normal
+Female,1,1,Low,High,1,31,Dry Cough,1,96,Normal
+Female,0,0,Normal,High,1,30,No Cough,0,98,Normal
+Female,1,1,Normal,Normal,1,33,Dry Cough,0,97,Normal
+Male,1,0,Normal,High,0,27,Wet Cough,1,100,Normal
+Male,0,1,Normal,High,1,62,Wet Cough,0,102,Normal
+Male,0,0,Normal,High,1,37,Dry Cough,1,101,Normal
+Female,1,0,Normal,High,1,56,No Cough,0,98,Normal
+Male,0,0,Low,High,1,50,Dry Cough,1,104,Normal
+Female,0,0,Normal,Normal,1,18,Wet Cough,0,100,Normal
+Female,0,1,Normal,High,0,38,Wet Cough,1,101,Normal
+Female,1,1,Low,Normal,0,71,No Cough,0,98,Normal
+Male,1,0,Normal,Normal,0,12,Dry Cough,0,99,Normal
+Male,1,1,Low,High,1,41,Dry Cough,0,96,Normal
+Male,0,0,Normal,Normal,1,38,Dry Cough,0,97,Normal
+Male,0,1,Normal,High,1,57,No Cough,0,98,Normal
+Female,1,0,Low,High,0,17,Dry Cough,1,96,Normal
+Male,1,0,High,Normal,1,19,Dry Cough,0,103,Normal
+Male,1,0,Normal,High,0,36,Dry Cough,1,99,Normal
+Male,1,0,Low,Normal,1,36,Dry Cough,0,98,Normal
+Male,0,1,Normal,Normal,0,44,Dry Cough,1,101,Normal
+Male,1,1,High,Normal,1,18,Dry Cough,1,98,Normal
+Female,1,1,High,High,1,22,No Cough,0,97,Normal
+Female,1,0,Normal,High,1,24,No Cough,0,102,Normal
+Female,1,0,High,Normal,0,40,Dry Cough,0,98,Normal
+Female,0,0,High,High,0,36,Dry Cough,0,101,Normal
+Male,1,1,Normal,High,0,35,Dry Cough,0,97,Normal
+Male,0,0,Low,High,1,25,Dry Cough,1,103,Normal
+Male,1,1,Normal,High,1,29,No Cough,1,96,Normal
+Male,0,1,Low,High,1,27,Wet Cough,0,100,Normal
+Male,1,1,Normal,High,0,39,Wet Cough,0,100,Normal
+Male,0,0,High,High,0,40,Wet Cough,0,104,Normal
+Male,1,0,Low,Normal,1,45,Dry Cough,1,102,Normal
+Female,0,0,Low,High,1,44,Wet Cough,0,98,Normal
+Male,1,1,Low,Normal,1,68,Dry Cough,0,97,Normal
+Female,0,1,Low,High,0,33,Wet Cough,1,100,Normal
+Female,0,1,Normal,High,1,31,Dry Cough,0,102,Normal
+Male,1,0,Low,Normal,0,68,No Cough,0,101,Normal
+Male,0,0,Normal,High,0,77,No Cough,1,101,Normal
+Male,0,0,High,High,1,61,No Cough,0,97,Normal
+Female,0,0,Normal,High,0,54,No Cough,1,98,Normal
+Female,0,0,Low,High,1,29,Wet Cough,0,97,Normal
+Female,1,0,High,High,0,63,No Cough,1,101,Normal
+Female,1,0,Normal,High,0,52,No Cough,0,99,Normal
+Female,0,1,Normal,Normal,1,42,Wet Cough,1,100,Normal
+Female,1,0,High,High,0,23,Wet Cough,0,102,Normal
+Male,1,1,Low,High,0,15,Dry Cough,0,99,Normal
+Male,1,0,Normal,Normal,1,17,Wet Cough,1,99,Normal
+Female,0,1,Low,High,0,31,No Cough,1,96,Normal
+Male,0,1,Low,High,0,62,Wet Cough,0,98,Normal
+Male,0,0,High,Normal,1,35,No Cough,0,98,Normal
+Male,1,1,High,High,1,72,Dry Cough,0,98,Normal
+Male,0,1,High,High,1,61,Wet Cough,0,102,Normal
+Female,1,0,Normal,Normal,1,19,No Cough,0,99,Normal
+Female,0,1,Low,Normal,1,56,Wet Cough,1,104,Normal
+Female,0,1,High,Normal,1,54,Wet Cough,1,104,Normal
+Male,0,1,High,High,0,31,Wet Cough,1,100,Normal
+Male,0,1,Normal,High,1,23,No Cough,0,98,Normal
+Male,0,1,High,High,0,49,Wet Cough,1,97,Normal
+Female,0,0,Low,High,0,56,Dry Cough,1,102,Normal
+Male,1,0,High,Normal,1,60,Dry Cough,0,97,Normal
+Male,1,1,High,High,0,31,Wet Cough,1,102,Normal
+Female,0,0,Normal,High,1,47,Dry Cough,1,96,Normal
+Male,0,0,High,High,0,35,No Cough,1,103,Normal
+Male,1,1,Low,High,0,79,Dry Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,High,High,0,58,No Cough,0,104,Normal
+Female,1,0,Low,Normal,0,68,Dry Cough,0,103,Normal
+Female,1,0,High,High,0,64,Dry Cough,0,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,0,High,Normal,0,24,No Cough,0,101,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Low,High,1,18,Dry Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Male,1,0,Normal,Normal,0,35,Wet Cough,0,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,0,1,Normal,Normal,1,13,Dry Cough,0,102,"Flu [Paracetamol, Antiviral]"
+Male,0,0,High,High,0,62,No Cough,1,96,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,Low,High,0,52,No Cough,1,97,"Hypertension [Amlodipine, Losartan]"
+Female,0,1,Normal,Normal,0,18,No Cough,1,96,"Gastric [Antacid, Omeprazole]"
+Female,0,0,Normal,Normal,1,26,Dry Cough,0,103,Normal
+Female,0,1,High,High,1,58,No Cough,0,96,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,High,Normal,0,19,Wet Cough,1,98,"Hypertension [Amlodipine, Losartan]"
+Female,1,0,High,Normal,0,70,No Cough,1,104,Normal
+Male,1,1,Low,High,1,45,No Cough,0,102,"Flu [Paracetamol, Antiviral]"
+Female,0,1,Normal,High,1,73,Wet Cough,0,98,"Hypertension [Amlodipine, Losartan]"
+Female,1,1,Low,High,0,76,Dry Cough,0,102,"Flu [Paracetamol, Antiviral]"
+Male,0,0,Low,High,0,26,No Cough,0,103,Normal
+Female,0,1,High,Normal,1,74,Dry Cough,1,104,Normal
+Male,1,0,Low,Normal,1,33,Wet Cough,0,103,Normal
+Male,1,0,Low,Normal,1,65,Dry Cough,0,104,Normal
+Male,0,1,High,High,0,17,No Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Low,Normal,0,14,No Cough,1,96,"Gastric [Antacid, Omeprazole]"
+Male,0,0,High,Normal,0,25,Wet Cough,0,103,Normal
+Female,0,1,High,High,1,75,No Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Female,1,0,Normal,High,0,37,Dry Cough,0,98,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,High,Normal,1,63,Dry Cough,0,103,Normal
+Female,1,0,Normal,Normal,0,52,Dry Cough,0,103,Normal
+Male,1,1,High,High,1,31,Wet Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,1,1,Normal,Normal,1,70,Dry Cough,0,103,Normal
+Male,1,0,Low,High,1,41,Dry Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,0,0,Normal,Normal,0,80,Dry Cough,1,96,"Gastric [Antacid, Omeprazole]"
+Female,0,0,Low,Normal,0,68,No Cough,1,100,"Gastric [Antacid, Omeprazole]"
+Male,1,1,High,Normal,1,12,Dry Cough,1,102,"Flu [Paracetamol, Antiviral]"
+Female,0,1,Low,High,0,11,No Cough,0,96,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,Normal,Normal,1,57,No Cough,1,101,"Asthma [Inhaler, Bronchodilator]"
+Female,0,1,Low,Normal,0,16,Wet Cough,0,99,Normal
+Female,1,0,High,Normal,0,16,Dry Cough,0,104,Normal
+Male,0,0,Low,Normal,0,65,Dry Cough,1,96,"Gastric [Antacid, Omeprazole]"
+Female,0,1,Normal,High,1,22,Wet Cough,1,101,"Flu [Paracetamol, Antiviral]"
+Male,1,1,Low,Normal,1,66,Wet Cough,0,96,"Asthma [Inhaler, Bronchodilator]"
+Male,0,0,Low,Normal,0,53,No Cough,0,99,Normal
+Male,1,1,Normal,Normal,0,64,No Cough,1,98,"Gastric [Antacid, Omeprazole]"
+Female,1,0,Normal,High,1,79,Dry Cough,1,97,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,High,Normal,1,52,No Cough,0,100,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,Low,Normal,0,43,No Cough,1,101,"Gastric [Antacid, Omeprazole]"
+Male,0,1,Low,Normal,1,39,Dry Cough,0,99,"Asthma [Inhaler, Bronchodilator]"
+Female,0,1,High,Normal,0,73,No Cough,0,104,Normal
+Female,1,0,High,High,1,75,Dry Cough,1,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,1,0,Low,Normal,1,68,Wet Cough,1,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,0,0,Normal,Normal,0,19,Dry Cough,0,98,Normal
+Female,0,0,High,Normal,0,47,Dry Cough,0,97,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,High,High,1,31,No Cough,0,101,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Low,Normal,1,31,No Cough,1,99,"Asthma [Inhaler, Bronchodilator]"
+Male,1,0,Low,High,0,73,Wet Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,0,1,Low,High,0,72,No Cough,0,100,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Low,High,1,42,Dry Cough,0,96,"Hypertension [Amlodipine, Losartan]"
+Female,1,1,Normal,High,1,42,No Cough,1,103,Normal
+Male,1,0,Low,High,0,75,Wet Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,0,1,Low,Normal,1,22,No Cough,0,96,"Asthma [Inhaler, Bronchodilator]"
+Female,1,0,Normal,High,0,76,No Cough,0,100,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,High,Normal,1,37,No Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Normal,High,1,10,Dry Cough,0,103,Normal
+Male,1,0,Normal,Normal,1,52,No Cough,0,100,"Asthma [Inhaler, Bronchodilator]"
+Female,0,0,High,Normal,0,78,No Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,1,0,Low,Normal,1,32,Wet Cough,1,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,0,Normal,Normal,1,45,Wet Cough,1,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,0,Low,Normal,0,72,No Cough,0,102,Normal
+Male,1,0,High,High,0,62,Dry Cough,1,104,Normal
+Female,0,0,Normal,Normal,1,43,Wet Cough,1,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,0,High,Normal,1,69,Wet Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,1,0,Low,Normal,0,68,Wet Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,1,1,Normal,High,0,32,Wet Cough,0,98,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,High,High,1,78,No Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Male,0,1,Normal,Normal,0,70,No Cough,1,98,"Gastric [Antacid, Omeprazole]"
+Female,0,1,High,High,0,61,Dry Cough,1,98,"Hypertension [Amlodipine, Losartan]"
+Female,1,0,High,Normal,1,72,No Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Low,High,0,72,Dry Cough,1,104,Normal
+Male,0,1,Low,High,1,26,Dry Cough,1,98,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,High,Normal,0,70,Dry Cough,1,103,Normal
+Female,0,0,Low,High,1,23,Wet Cough,1,96,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,High,Normal,1,70,No Cough,0,101,"Hypertension [Amlodipine, Losartan]"
+Male,0,1,Normal,Normal,0,62,Wet Cough,1,102,"Flu [Paracetamol, Antiviral]"
+Female,0,0,High,Normal,0,22,Dry Cough,1,98,"Hypertension [Amlodipine, Losartan]"
+Male,0,1,Low,High,0,44,Wet Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,1,1,Normal,High,1,10,Wet Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Low,Normal,0,40,Wet Cough,1,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,1,1,High,Normal,1,64,No Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Male,1,0,Normal,High,0,11,Dry Cough,1,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,0,High,Normal,1,61,Dry Cough,1,98,"Hypertension [Amlodipine, Losartan]"
+Female,1,0,High,Normal,1,35,No Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Male,0,1,Normal,Normal,0,53,No Cough,1,99,"Gastric [Antacid, Omeprazole]"
+Male,0,1,High,Normal,0,27,No Cough,1,102,"Flu [Paracetamol, Antiviral]"
+Female,0,1,Normal,High,1,74,No Cough,0,102,"Flu [Paracetamol, Antiviral]"
+Male,1,0,Normal,Normal,1,47,No Cough,1,104,Normal
+Male,1,1,High,High,1,58,Wet Cough,1,103,Normal
+Male,1,1,High,High,1,60,Wet Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,High,High,1,61,No Cough,0,98,"Hypertension [Amlodipine, Losartan]"
+Female,1,1,Normal,High,1,42,Dry Cough,0,104,Normal
+Female,0,0,Low,High,1,17,No Cough,0,101,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Normal,Normal,1,22,Dry Cough,1,99,"Asthma [Inhaler, Bronchodilator]"
+Male,0,1,Low,High,0,50,Dry Cough,1,103,Normal
+Male,0,1,Low,Normal,0,68,Dry Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,0,1,High,High,0,39,Dry Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,Low,High,1,48,No Cough,1,98,"Hypertension [Amlodipine, Losartan]"
+Female,0,1,Normal,High,1,22,No Cough,1,102,"Flu [Paracetamol, Antiviral]"
+Female,0,1,High,High,1,27,Dry Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,Low,Normal,1,56,Wet Cough,0,97,"Asthma [Inhaler, Bronchodilator]"
+Male,0,0,Low,High,1,55,Dry Cough,0,103,Normal
+Female,0,1,Low,Normal,0,31,No Cough,0,104,Normal
+Male,1,0,High,High,1,40,No Cough,0,97,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Normal,Normal,0,28,No Cough,0,100,Normal
+Male,0,0,Normal,High,1,45,Dry Cough,0,104,Normal
+Female,0,0,Normal,Normal,1,14,No Cough,0,96,"Asthma [Inhaler, Bronchodilator]"
+Female,1,0,Normal,Normal,0,28,No Cough,1,99,"Gastric [Antacid, Omeprazole]"
+Male,0,1,Normal,Normal,0,79,No Cough,1,100,"Gastric [Antacid, Omeprazole]"
+Male,0,0,Low,Normal,1,71,Wet Cough,0,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,1,Low,Normal,1,24,Dry Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Male,1,1,High,High,0,65,Dry Cough,1,96,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Low,High,0,25,Dry Cough,1,103,Normal
+Female,0,0,High,High,0,25,Wet Cough,0,104,Normal
+Female,1,1,Normal,High,0,60,Wet Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Male,1,1,Normal,Normal,1,51,Dry Cough,0,98,"Asthma [Inhaler, Bronchodilator]"
+Female,1,1,Normal,Normal,0,12,Dry Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,1,Normal,Normal,1,74,Wet Cough,0,104,Normal
+Female,0,0,Low,High,1,28,Wet Cough,1,103,Normal
+Female,1,1,High,Normal,0,20,No Cough,0,102,"Flu [Paracetamol, Antiviral]"
+Female,0,1,Normal,Normal,0,76,Wet Cough,1,97,"Gastric [Antacid, Omeprazole]"
+Female,1,0,Low,High,0,72,Wet Cough,0,103,Normal
+Female,1,0,High,Normal,0,22,Dry Cough,0,104,Normal
+Female,1,0,High,Normal,1,36,Wet Cough,0,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,1,Normal,High,0,40,No Cough,0,102,"Flu [Paracetamol, Antiviral]"
+Female,1,1,Low,High,1,77,Wet Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Female,1,1,High,Normal,0,50,Wet Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,0,Normal,High,1,13,Dry Cough,1,96,"Hypertension [Amlodipine, Losartan]"
+Female,0,1,Normal,Normal,0,17,Dry Cough,0,98,Normal
+Male,0,1,Normal,High,1,22,Wet Cough,1,97,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Normal,Normal,0,50,Dry Cough,0,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,1,Normal,Normal,0,18,Dry Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Female,0,1,Low,High,0,28,Dry Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,1,Normal,Normal,1,19,Dry Cough,0,98,"Asthma [Inhaler, Bronchodilator]"
+Female,1,0,Normal,High,1,64,No Cough,1,101,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Normal,Normal,0,26,Wet Cough,1,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,0,Normal,High,0,72,Wet Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Male,0,1,Normal,High,0,36,Wet Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,1,1,High,High,0,48,No Cough,0,98,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,High,High,1,33,Wet Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,High,High,1,69,No Cough,1,102,"Flu [Paracetamol, Antiviral]"
+Female,1,0,High,High,0,53,No Cough,1,100,"Hypertension [Amlodipine, Losartan]"
+Male,0,1,Normal,Normal,0,73,No Cough,1,102,"Flu [Paracetamol, Antiviral]"
+Male,0,1,High,High,1,33,Dry Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Male,0,1,Normal,High,1,10,Dry Cough,1,101,"Flu [Paracetamol, Antiviral]"
+Female,0,1,Normal,High,0,48,No Cough,0,100,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,Low,High,1,78,Wet Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,1,0,High,High,1,77,Wet Cough,1,96,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Low,Normal,1,44,No Cough,0,103,Normal
+Male,0,0,Normal,Normal,1,78,Wet Cough,0,96,"Asthma [Inhaler, Bronchodilator]"
+Female,0,0,Normal,High,1,31,Dry Cough,1,98,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,High,Normal,1,60,Dry Cough,1,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,0,Low,Normal,1,57,No Cough,1,97,"Asthma [Inhaler, Bronchodilator]"
+Female,1,0,Low,High,0,53,No Cough,1,96,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Normal,Normal,1,48,Dry Cough,0,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,0,0,High,Normal,1,21,Dry Cough,0,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Male,1,1,High,Normal,0,36,No Cough,1,100,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,Low,Normal,1,74,Dry Cough,0,98,"Asthma [Inhaler, Bronchodilator]"
+Female,1,0,Normal,Normal,0,76,No Cough,1,96,"Gastric [Antacid, Omeprazole]"
+Male,0,0,Normal,High,1,79,Wet Cough,1,103,Normal
+Male,1,0,Low,High,0,42,Dry Cough,0,103,Normal
+Male,0,1,High,High,0,56,Dry Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Normal,High,1,62,Dry Cough,1,104,Normal
+Male,0,0,Low,High,1,62,Wet Cough,1,104,Normal
+Female,1,0,High,High,0,26,No Cough,0,100,"Hypertension [Amlodipine, Losartan]"
+Female,1,1,Low,High,0,34,Wet Cough,0,104,Normal
+Female,1,0,High,High,0,42,Wet Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,1,Low,High,0,23,No Cough,1,101,"Flu [Paracetamol, Antiviral]"
+Female,0,0,Normal,Normal,0,17,Wet Cough,1,103,Normal
+Male,0,1,Normal,High,1,12,Dry Cough,1,104,Normal
+Female,1,1,High,Normal,1,33,No Cough,1,101,"Flu [Paracetamol, Antiviral]"
+Male,0,1,Normal,High,0,51,Wet Cough,0,104,Normal
+Male,1,1,Normal,High,1,16,No Cough,0,100,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,Normal,Normal,1,46,Wet Cough,1,103,Normal
+Male,0,1,High,Normal,1,72,Wet Cough,0,99,"Hypertension [Amlodipine, Losartan]"
+Male,1,0,High,High,1,57,Wet Cough,0,104,Normal
+Male,1,1,Normal,High,1,71,Wet Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Female,1,0,High,High,0,78,Wet Cough,0,97,"Hypertension [Amlodipine, Losartan]"
+Female,1,0,Low,Normal,1,74,No Cough,0,101,"Asthma [Inhaler, Bronchodilator]"
+Male,0,1,Normal,Normal,0,71,Wet Cough,0,98,Normal
+Female,0,1,Normal,High,0,56,Dry Cough,0,102,"Flu [Paracetamol, Antiviral]"
+Female,0,1,Low,High,0,70,Dry Cough,1,104,Normal
+Female,0,0,Normal,Normal,1,38,Wet Cough,0,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,1,Low,High,0,73,Dry Cough,1,99,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,Normal,Normal,0,53,Wet Cough,1,97,"Gastric [Antacid, Omeprazole]"
+Male,1,0,High,Normal,0,21,No Cough,0,97,"Hypertension [Amlodipine, Losartan]"
+Female,1,0,High,Normal,0,78,Dry Cough,1,101,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,0,High,High,0,52,Wet Cough,1,104,Normal
+Male,0,1,Normal,Normal,0,17,No Cough,1,99,"Gastric [Antacid, Omeprazole]"
+Male,1,0,High,Normal,0,52,No Cough,0,96,"Hypertension [Amlodipine, Losartan]"
+Male,0,0,Normal,High,0,41,Wet Cough,1,96,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,High,High,0,38,Dry Cough,1,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,1,Low,High,1,13,No Cough,0,97,"Hypertension [Amlodipine, Losartan]"
+Female,0,0,Low,High,0,26,Wet Cough,0,102,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,1,Low,Normal,1,39,Dry Cough,0,99,"Asthma [Inhaler, Bronchodilator]"
+Female,1,1,Normal,High,0,77,Wet Cough,1,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,0,0,Normal,Normal,0,26,Dry Cough,1,103,Normal
+Female,0,0,Normal,Normal,1,54,Wet Cough,1,100,"Cough Infection [Cough Syrup, Antibiotic]"
+Female,1,0,Normal,Normal,1,28,No Cough,0,96,"Asthma [Inhaler, Bronchodilator]"
+Female,0,1,Normal,Normal,0,40,No Cough,1,102,"Flu [Paracetamol, Antiviral]"
+Male,1,1,High,High,0,73,Dry Cough,0,101,"Flu [Paracetamol, Antiviral]"
+Male,1,1,Normal,Normal,1,21,Dry Cough,1,104,Normal

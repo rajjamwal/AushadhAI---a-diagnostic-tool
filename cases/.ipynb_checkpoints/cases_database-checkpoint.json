@@ -1,0 +1,122 @@
+[
+    {
+        "case_id": "CASE_20250314114732",
+        "patient_name": "raj",
+        "created_at": "2025-03-14 11:47:32",
+        "symptom_data": {
+            "confidence": 96.73278331756592,
+            "inputs": {
+                "Age": 56,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 97.75548577308655,
+            "image_path": "uploads/9.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "yhjj",
+        "doctor_validation": {
+            "confirmed_disease": "flu",
+            "confirmed_severity": "\u0938\u093e\u092e\u093e\u0928\u094d\u092f (Normal)",
+            "treatment_recommendation": "ok",
+            "doctor_notes": "oks"
+        },
+        "validated_at": "2025-03-14 20:03:31"
+    },
+    {
+        "case_id": "CASE_20250314135323",
+        "patient_name": "hardik",
+        "created_at": "2025-03-14 13:53:23",
+        "symptom_data": {
+            "confidence": 93.77068281173706,
+            "inputs": {
+                "Age": 67,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 96.75215482711792,
+            "image_path": "uploads/11.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "hello",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250314141657",
+        "patient_name": "Sheetal",
+        "created_at": "2025-03-14 14:16:57",
+        "symptom_data": {
+            "confidence": 97.63777256011963,
+            "inputs": {
+                "Age": 34,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 0,
+                "Cough": 0,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 0,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Normal [ No medication needed]"
+        },
+        "image_data": {
+            "confidence": 96.795254945755,
+            "image_path": "uploads/7.jpg",
+            "original_prediction": "malignant",
+            "severity": "\u0917\u0902\u092d\u0940\u0930 (Severe)"
+        },
+        "notes": "isko khansi bahut hai",
+        "doctor_validation": null,
+        "validated_at": null
+    },
+    {
+        "case_id": "CASE_20250314142700",
+        "patient_name": "shave",
+        "created_at": "2025-03-14 14:27:00",
+        "symptom_data": {
+            "confidence": 99.77784752845764,
+            "inputs": {
+                "Age": 34,
+                "Bloating": 0,
+                "Blood_Pressure": "Normal",
+                "Cholesterol_Level": "Normal",
+                "Common_Cold": 1,
+                "Cough": 1,
+                "Difficulty_in_Breathing": 0,
+                "Fatigue": 1,
+                "Fever": 0,
+                "Gender": "Male"
+            },
+            "prediction": "Flu [ Oseltamivir, Paracetamol]"
+        },
+        "image_data": {},
+        "notes": "nothing",
+        "doctor_validation": null,
+        "validated_at": null
+    }
+]

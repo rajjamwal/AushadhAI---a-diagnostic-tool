@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>मामला विवरण</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f0f4f8;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 20px 0;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      margin-bottom: 20px;
+      font-size: 2.5em;
+      padding: 15px;
+      background: linear-gradient(to right, #3498db, #2980b9);
+      border-radius: 8px;
+    }
+
+    .case-details {
+      margin-bottom: 30px;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .prediction {
+      padding: 15px;
+      background: #eaf2ff;
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+
+    textarea {
+      width: 100%;
+      height: 100px;
+      padding: 10px;
+      margin: 10px 0;
+    }
+
+    .nav-links {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      margin: 0 10px;
+      color: #3498db;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>मामला विवरण - {{ case.case_id }}</h1>
+    <div class="nav-links">
+      <a href="/doctor_dashboard">वापस डैशबोर्ड पर</a>
+    </div>
+
+    <div class="case-details">
+      <div class="section">
+        <h2>रोगी जानकारी</h2>
+        <p>नाम: {{ case.patient_name }}</p>
+        <p>तिथि: {{ case.created_at }}</p>
+        <p>नोट्स: {{ case.notes }}</p>
+      </div>
+
+      <div class="section">
+        <h2>लक्षण विश्लेषण</h2>
+        <div class="prediction">
+          <strong>AI भविष्यवाणी:</strong> {{ case.symptom_data.prediction }} ({{ case.symptom_data.confidence|round(2) }}%)<br>
+          <strong>लक्षण:</strong> 
+          बुखार: {{ case.symptom_data.inputs.Fever }}, 
+          खांसी: {{ case.symptom_data.inputs.Cough }}, 
+          उम्र: {{ case.symptom_data.inputs.Age }}
+        </div>
+      </div>
+
+      {% if case.image_data %}
+      <div class="section">
+        <h2>छवि विश्लेषण</h2>
+        <div class="prediction">
+          <strong>AI भविष्यवाणी:</strong> {{ case.image_data.severity }} ({{ case.image_data.confidence|round(2) }}%)<br>
+          <img src="{{ url_for('static', filename=case.image_data.image_path) }}" width="200" alt="Uploaded lesion image">
+        </div>
+      </div>
+      {% endif %}
+
+      <form method="POST" action="/validate_case/{{ case.case_id }}">
+        <h2>डॉक्टर सत्यापन</h2>
+        
+        <label for="confirmed_disease">पुष्टि की गई बीमारी:</label>
+        <input type="text" id="confirmed_disease" name="confirmed_disease" required>
+        
+        <label for="confirmed_severity">गंभीरता स्तर:</label>
+        <select id="confirmed_severity" name="confirmed_severity" required>
+          <option value="सामान्य (Normal)">सामान्य</option>
+          <option value="गंभीर (Severe)">गंभीर</option>
+        </select>
+
+        <label for="treatment_recommendation">उपचार सिफारिश:</label>
+        <textarea id="treatment_recommendation" name="treatment_recommendation" required></textarea>
+
+        <label for="doctor_notes">डॉक्टर नोट्स:</label>
+        <textarea id="doctor_notes" name="doctor_notes"></textarea>
+
+        <button type="submit">सत्यापन जमा करें</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

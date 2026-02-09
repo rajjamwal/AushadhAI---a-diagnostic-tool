@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>औषधAI - सदस्य डैशबोर्ड</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f0f4f8;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 960px;
+      margin: 20px 0;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 2.5em;
+      letter-spacing: 1px;
+      padding: 15px;
+      background: linear-gradient(to right, #3498db, #2980b9);
+      color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .result {
+      margin-top: 20px;
+      padding: 15px;
+      background-color: #eaf2ff;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.2em;
+      color: #2c3e50;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #34495e;
+      color: #fff;
+      width: 100%;
+      box-sizing: border-box;
+      border-radius: 8px;
+    }
+
+    .section-title {
+      color: #2980b9;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 8px;
+      margin-top: 30px;
+    }
+
+    /* Wizard Styles */
+    .wizard-step {
+      display: none;
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .wizard-step h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .wizard-btn, .wizard-next-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 5px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+
+    .wizard-btn:hover, .wizard-next-btn:hover {
+      background: #2980b9;
+      transform: translateY(-2px);
+    }
+
+    .wizard-btn i, .wizard-next-btn i {
+      margin-right: 8px;
+    }
+
+    #wizard-progress {
+      margin: 20px 0;
+    }
+
+    #current-step, #progress-percent {
+      font-size: 14px;
+      color: #7f8c8d;
+    }
+
+    /* Speech Recognition Styles */
+    #recording-status {
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+
+    #start-recording, #stop-recording {
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    #start-recording:hover {
+      background: #2980b9 !important;
+      transform: scale(1.05);
+    }
+
+    #stop-recording:hover {
+      background: #c0392b !important;
+      transform: scale(1.05);
+    }
+
+    /* Form Styles */
+    #image-upload-form, #case-submission {
+      margin-top: 30px;
+    }
+
+    textarea, input[type="text"], input[type="number"], input[type="file"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 16px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 16px;
+      transition: border 0.3s ease;
+    }
+
+    textarea:focus, input[type="text"]:focus, 
+    input[type="number"]:focus, input[type="file"]:focus {
+      border-color: #3498db;
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+    }
+
+    button[type="submit"] {
+      background-color: #2ecc71;
+      color: white;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 18px;
+      transition: all 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #27ae60;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Previous Cases */
+    .previous-cases {
+      margin-top: 40px;
+    }
+
+    .case-card {
+      padding: 15px;
+      margin-bottom: 20px;
+      background: #f8f9fa;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .case-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    .doctor-prediction {
+      margin-top: 10px;
+      padding: 10px;
+      background: #e3f2fd;
+      border-radius: 6px;
+    }
+
+    .order-button {
+      display: inline-block;
+      background: #3498db;
+      color: white;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .order-button:hover {
+      background: #2980b9;
+      transform: translateY(-2px);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-links {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      margin: 0 10px;
+      color: #3498db;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      background-color: #eaf2ff;
+      transform: translateY(-2px);
+    }
+
+    /* Health Tips */
+    .health-tips {
+      margin-top: 40px;
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .health-tips h2 {
+      color: #2980b9;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 8px;
+    }
+
+    .tip {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+      padding: 10px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+
+    .tip:hover {
+      transform: translateX(5px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .tip-icon {
+      font-size: 24px;
+      margin-right: 15px;
+      width: 40px;
+      text-align: center;
+    }
+
+    .tip-content {
+      flex: 1;
+    }
+
+    /* Loading Animation */
+    .loading {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      border: 3px solid rgba(255,255,255,.3);
+      border-radius: 50%;
+      border-top-color: #fff;
+      animation: spin 1s ease-in-out infinite;
+      margin-right: 10px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Pulse Animation */
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fas fa-heartbeat"></i> औषधAI</h1>
+    <div class="nav-links">
+      <a href="/member_dashboard"><i class="fas fa-home"></i> मुख्य डैशबोर्ड</a>
+      <a href="/logout"><i class="fas fa-sign-out-alt"></i> लॉग आउट</a>
+    </div>
+
+    <!-- Symptom Wizard -->
+    <h2 class="section-title"><i class="fas fa-stethoscope"></i> लक्षण विश्लेषण</h2>
+    <div id="symptom-wizard">
+      <!-- Wizard steps will be inserted here by JavaScript -->
+    </div>
+    <div id="symptom-result" class="result" style="display: none;"></div>
+
+    <!-- Image Upload Form (Initially Hidden) -->
+    <div id="image-upload-section" style="display: none;">
+      <h2 class="section-title"><i class="fas fa-camera"></i> छवि विश्लेषण</h2>
+      <form id="image-upload-form" enctype="multipart/form-data">
+        <label for="image"><i class="fas fa-upload"></i> त्वचा के घाव की छवि अपलोड करें:</label>
+        <input type="file" id="image" name="image" accept=".png,.jpg,.jpeg" required>
+        <button type="submit"><i class="fas fa-search"></i> विश्लेषण करें</button>
+      </form>
+      <div id="image-result" class="result" style="display: none;"></div>
+    </div>
+
+    <!-- Case Submission Form (Initially Hidden) -->
+    <div id="case-submission" class="case-submission" style="display: none;">
+      <h2 class="section-title"><i class="fas fa-user-md"></i> डॉक्टर के सत्यापन के लिए भेजें</h2>
+      <form id="submit-case-form">
+        <label for="patient_name"><i class="fas fa-user"></i> मरीज का नाम:</label>
+        <input type="text" id="patient_name" name="patient_name" required>
+
+        <label for="patient_notes"><i class="fas fa-notes-medical"></i> अतिरिक्त नोट्स:</label>
+        <textarea id="patient_notes" name="patient_notes"></textarea>
+        <div style="display: flex; align-items: center; margin-bottom: 16px;">
+          <button type="button" id="start-recording" style="padding: 10px 15px; background: #3498db; color: white; border: none; border-radius: 4px; margin-right: 10px;">
+            <i class="fas fa-microphone"></i> रिकॉर्ड करें
+          </button>
+          <button type="button" id="stop-recording" style="padding: 10px 15px; background: #e74c3c; color: white; border: none; border-radius: 4px; display: none;">
+            <i class="fas fa-stop"></i> रोकें
+          </button>
+          <div id="recording-status" style="margin-left: 10px; color: #7f8c8d;"></div>
+        </div>
+
+        <button type="submit"><i class="fas fa-paper-plane"></i> सबमिट करें</button>
+      </form>
+      <div id="submission-result" class="result" style="display: none;"></div>
+    </div>
+
+    <!-- Previous Cases -->
+    <div class="previous-cases">
+      <h2 class="section-title"><i class="fas fa-history"></i> पिछले मामले</h2>
+      {% for case in cases %}
+        <div class="case-card">
+          <h3><i class="fas fa-file-medical"></i> मामला ID: {{ case.case_id }}</h3>
+          <div class="case-details">
+            <div class="prediction">
+              <strong><i class="fas fa-robot"></i> AI भविष्यवाणी:</strong> {{ case.symptom_data.prediction }} ({{ case.symptom_data.confidence|round(2) }}%)
+            </div>
+            {% if case.doctor_validation %}
+              <div class="doctor-prediction">
+                <strong><i class="fas fa-user-md"></i> डॉक्टर की पुष्टि:</strong><br>
+                <i class="fas fa-disease"></i> बीमारी: {{ case.doctor_validation.confirmed_disease }}<br>
+                <i class="fas fa-prescription-bottle-alt"></i> उपचार: {{ case.doctor_validation.treatment_recommendation }}
+              </div>
+              <a href="/pharmacy_order/{{ case.case_id }}" class="order-button">
+                <i class="fas fa-pills"></i> दवाई ऑर्डर करें
+              </a>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Health Tips Section -->
+    <div class="health-tips">
+      <h2><i class="fas fa-heartbeat"></i> स्वास्थ्य सुझाव</h2>
+      
+      <div class="tip">
+        <div class="tip-icon">🚶</div>
+        <div class="tip-content">Take short breaks to walk if you sit for long periods.</div>
+      </div>
+      
+      <div class="tip">
+        <div class="tip-icon">😴</div>
+        <div class="tip-content">Get 7-9 hours of quality sleep each night.</div>
+      </div>
+      
+      <div class="tip">
+        <div class="tip-icon">💊</div>
+        <div class="tip-content">Take as Prescribed – Always follow your doctor's instructions and never adjust the dosage yourself.</div>
+      </div>
+      
+      <div class="tip">
+        <div class="tip-icon">🩺</div>
+        <div class="tip-content">Regular Check-ups – Early detection of issues can prevent serious conditions.</div>
+      </div>
+      
+      <div class="tip">
+        <div class="tip-icon"><i class="fas fa-water"></i></div>
+        <div class="tip-content">Stay hydrated by drinking at least 8 glasses of water daily.</div>
+      </div>
+      
+      <div class="tip">
+        <div class="tip-icon"><i class="fas fa-apple-alt"></i></div>
+        <div class="tip-content">Eat a balanced diet with plenty of fruits and vegetables.</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 औषधAI. सर्वाधिकार सुरक्षित।</p>
+  </footer>
+
+  <script>
+  // Speech Recognition Setup
+  const startBtn = document.getElementById('start-recording');
+  const stopBtn = document.getElementById('stop-recording');
+  const notesTextarea = document.getElementById('patient_notes');
+  const recordingStatus = document.getElementById('recording-status');
+  
+  // Check browser support
+  if (!('webkitSpeechRecognition' in window) && !('SpeechRecognition' in window)) {
+    startBtn.disabled = true;
+    recordingStatus.textContent = "आपका ब्राउज़र स्पीच रिकॉग्निशन का समर्थन नहीं करता";
+  } else {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const recognition = new SpeechRecognition();
+    
+    recognition.continuous = true;
+    recognition.interimResults = true;
+    recognition.lang = 'hi-IN'; // Hindi language
+    
+    startBtn.addEventListener('click', () => {
+      recognition.start();
+      startBtn.style.display = 'none';
+      stopBtn.style.display = 'inline-block';
+      recordingStatus.textContent = "सुन रहा हूँ...";
+      recordingStatus.style.color = '#27ae60';
+      startBtn.classList.remove('pulse');
+    });
+    
+    stopBtn.addEventListener('click', () => {
+      recognition.stop();
+      startBtn.style.display = 'inline-block';
+      stopBtn.style.display = 'none';
+      recordingStatus.textContent = "रिकॉर्डिंग बंद";
+      recordingStatus.style.color = '#7f8c8d';
+    });
+    
+    recognition.onresult = (event) => {
+      let interimTranscript = '';
+      let finalTranscript = '';
+      
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        const transcript = event.results[i][0].transcript;
+        if (event.results[i].isFinal) {
+          finalTranscript += transcript;
+        } else {
+          interimTranscript += transcript;
+        }
+      }
+      
+      // Append to existing notes
+      notesTextarea.value += finalTranscript;
+    };
+    
+    recognition.onerror = (event) => {
+      console.error('Speech recognition error', event.error);
+      recordingStatus.textContent = `त्रुटि: ${event.error}`;
+      recordingStatus.style.color = '#e74c3c';
+      startBtn.style.display = 'inline-block';
+      stopBtn.style.display = 'none';
+    };
+    
+    recognition.onend = () => {
+      if (stopBtn.style.display !== 'none') {
+        recordingStatus.textContent = "रिकॉर्डिंग स्वचालित रूप से बंद";
+        recordingStatus.style.color = '#e67e22';
+        startBtn.style.display = 'inline-block';
+        stopBtn.style.display = 'none';
+      }
+    };
+
+    // Add pulse animation to start button
+    startBtn.classList.add('pulse');
+  }
+</script>
+
+  <script>
+    // Wizard Configuration
+    const wizardSteps = [
+      {
+        question: "क्या आपको खाँसी है?",
+        type: "buttons",
+        options: [
+          { text: "हाँ", value: "1", icon: "fas fa-check-circle" },
+          { text: "नहीं", value: "0", icon: "fas fa-times-circle" }
+        ],
+        field: "Cough"
+      },
+      {
+        question: "आपकी खाँसी कैसी है?",
+        type: "buttons",
+        options: [
+          { text: "सूखी खाँसी", value: "1", icon: "fas fa-wind" },
+          { text: "बलगम खाँसी", value: "2", icon: "fas fa-lungs" }
+        ],
+        field: "CoughType",
+        condition: { field: "Cough", value: "1" }
+      },
+      {
+        question: "क्या आपको थकान महसूस होती है?",
+        type: "buttons",
+        options: [
+          { text: "हाँ", value: "1", icon: "fas fa-tired" },
+          { text: "नहीं", value: "0", icon: "fas fa-battery-full" }
+        ],
+        field: "Fatigue"
+      },
+      {
+        question: "क्या आपको सामान्य सर्दी है?",
+        type: "buttons",
+        options: [
+          { text: "हाँ", value: "1", icon: "fas fa-snowflake" },
+          { text: "नहीं", value: "0", icon: "fas fa-sun" }
+        ],
+        field: "Common_Cold"
+      },
+      {
+        question: "क्या आपको सांस लेने में कठिनाई हो रही है?",
+        type: "buttons",
+        options: [
+          { text: "हाँ", value: "1", icon: "fas fa-lungs-virus" },
+          { text: "नहीं", value: "0", icon: "fas fa-lungs" }
+        ],
+        field: "Difficulty_in_Breathing"
+      },
+      {
+        question: "आपकी उम्र क्या है?",
+        type: "number",
+        field: "Age",
+        min: 1,
+        max: 120,
+        default: "30",
+        icon: "fas fa-birthday-cake"
+      },
+      {
+        question: "आपका लिंग क्या है?",
+        type: "buttons",
+        options: [
+          { text: "पुरुष", value: "Male", icon: "fas fa-mars" },
+          { text: "महिला", value: "Female", icon: "fas fa-venus" }
+        ],
+        field: "Gender"
+      },
+      {
+        question: "आपका रक्तचाप स्तर क्या है?",
+        type: "buttons",
+        options: [
+          { text: "सामान्य", value: "Normal", icon: "fas fa-heartbeat" },
+          { text: "कम", value: "Low", icon: "fas fa-tint" },
+          { text: "उच्च", value: "High", icon: "fas fa-tint" }
+        ],
+        field: "Blood_Pressure"
+      },
+      {
+        question: "आपका कोलेस्ट्रॉल स्तर क्या है?",
+        type: "buttons",
+        options: [
+          { text: "सामान्य", value: "Normal", icon: "fas fa-heart" },
+          { text: "कम", value: "Low", icon: "fas fa-heart" },
+          { text: "उच्च", value: "High", icon: "fas fa-heart" }
+        ],
+        field: "Cholesterol_Level"
+      },
+      {
+        question: "क्या आपको पेट फूलने की समस्या है?",
+        type: "buttons",
+        options: [
+          { text: "हाँ", value: "1", icon: "fas fa-belly" },
+          { text: "नहीं", value: "0", icon: "fas fa-smile" }
+        ],
+        field: "Bloating"
+      },
+      {
+        question: "आपका तापमान (°F में) क्या है?",
+        type: "number",
+        field: "Temperature",
+        min: 90,
+        max: 110,
+        step: "0.1",
+        default: "98.6",
+        icon: "fas fa-thermometer-half"
+      }
+    ];
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const wizard = document.getElementById('symptom-wizard');
+      const symptomResult = document.getElementById('symptom-result');
+      const imageUploadSection = document.getElementById('image-upload-section');
+      const caseSubmission = document.getElementById('case-submission');
+      
+      // Initialize wizard
+      initWizard();
+      
+      // Form submission handlers
+      document.getElementById('image-upload-form').addEventListener('submit', handleImageUpload);
+      document.getElementById('submit-case-form').addEventListener('submit', handleCaseSubmission);
+
+      function initWizard() {
+        // Create wizard steps
+        wizardSteps.forEach((step, index) => {
+          const stepDiv = document.createElement('div');
+          stepDiv.className = 'wizard-step';
+          stepDiv.dataset.step = index + 1;
+          stepDiv.dataset.field = step.field;
+          
+          if (step.condition) {
+            stepDiv.dataset.condition = step.condition.field;
+            stepDiv.dataset.conditionValue = step.condition.value;
+          }
+          
+          let questionHtml = `<h3>`;
+          if (step.icon) {
+            questionHtml += `<i class="${step.icon}"></i> `;
+          }
+          questionHtml += `${step.question}</h3>`;
+          
+          let inputHtml = '';
+          if (step.type === 'buttons') {
+            inputHtml = step.options.map(opt => {
+              let iconHtml = opt.icon ? `<i class="${opt.icon}"></i> ` : '';
+              return `<button type="button" class="wizard-btn" data-value="${opt.value}">${iconHtml}${opt.text}</button>`;
+            }).join('');
+          } else {
+            let iconHtml = step.icon ? `<i class="${step.icon}"></i> ` : '';
+            inputHtml = `
+              <div style="display: flex; align-items: center;">
+                ${iconHtml}
+                <input type="number" id="wizard-${step.field}" min="${step.min}" max="${step.max}" 
+                  step="${step.step || '1'}" value="${step.default || ''}" 
+                  style="flex: 1; padding: 10px; margin-left: 10px; margin-bottom: 10px;">
+              </div>
+              <button type="button" class="wizard-next-btn"><i class="fas fa-arrow-right"></i> अगला</button>
+            `;
+          }
+          
+          stepDiv.innerHTML = questionHtml + inputHtml;
+          wizard.appendChild(stepDiv);
+        });
+        
+        // Add progress bar
+        const progressDiv = document.createElement('div');
+        progressDiv.id = 'wizard-progress';
+        progressDiv.innerHTML = `
+          <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+            <span id="current-step"><i class="fas fa-question-circle"></i> प्रश्न 1/${wizardSteps.length}</span>
+            <span id="progress-percent">0%</span>
+          </div>
+          <div style="height: 8px; background: #ddd; width: 100%; border-radius: 4px;">
+            <div id="progress-bar" style="height: 100%; width: 0%; background: #2ecc71; border-radius: 4px;"></div>
+          </div>
+        `;
+        wizard.appendChild(progressDiv);
+        
+        // Add navigation buttons
+        const navDiv = document.createElement('div');
+        navDiv.style.display = 'flex';
+        navDiv.style.justifyContent = 'space-between';
+        navDiv.style.marginTop = '20px';
+        navDiv.innerHTML = `
+          <button id="wizard-back" style="padding: 10px 20px; background: #95a5a6; color: white; border: none; border-radius: 4px; visibility: hidden;">
+            <i class="fas fa-arrow-left"></i> पिछला प्रश्न
+          </button>
+          <button id="wizard-skip" style="padding: 10px 20px; background: #e67e22; color: white; border: none; border-radius: 4px;">
+            <i class="fas fa-forward"></i> अभी छोड़ें
+          </button>
+        `;
+        wizard.appendChild(navDiv);
+        
+        // Initialize wizard functionality
+        initWizardFunctionality();
+      }
+      
+      function initWizardFunctionality() {
+        const steps = Array.from(document.querySelectorAll('.wizard-step'));
+        const progressBar = document.getElementById('progress-bar');
+        const currentStepText = document.getElementById('current-step');
+        const progressPercent = document.getElementById('progress-percent');
+        const backBtn = document.getElementById('wizard-back');
+        const skipBtn = document.getElementById('wizard-skip');
+        
+        let currentStep = 1;
+        const totalSteps = steps.length;
+        const answers = {};
+        const stepHistory = [];
+        
+        // Show first step
+        showStep(currentStep);
+        
+        // Handle button clicks
+        wizard.addEventListener('click', function(e) {
+          if (e.target.classList.contains('wizard-btn')) {
+            const step = e.target.closest('.wizard-step');
+            const question = parseInt(step.dataset.step);
+            const value = e.target.dataset.value;
+            const field = step.dataset.field;
+            
+            // Store answer
+            answers[field] = value;
+            
+            // Move to next step
+            navigateToStep(currentStep + 1);
+          }
+          
+          if (e.target.classList.contains('wizard-next-btn')) {
+            const step = e.target.closest('.wizard-step');
+            const question = parseInt(step.dataset.step);
+            const field = step.dataset.field;
+            const input = document.getElementById(`wizard-${field}`);
+            const value = input.value;
+            
+            if (!value) {
+              alert('कृपया उत्तर दें');
+              return;
+            }
+            
+            // Store answer
+            answers[field] = value;
+            
+            // Move to next step
+            navigateToStep(currentStep + 1);
+          }
+        });
+        
+        // Back button handler
+        backBtn.addEventListener('click', function() {
+          if (stepHistory.length > 0) {
+            const prevStep = stepHistory.pop();
+            navigateToStep(prevStep, true);
+          }
+        });
+        
+        // Skip button handler
+        skipBtn.addEventListener('click', function() {
+          // Mark all remaining steps as skipped
+          for (let i = currentStep; i <= totalSteps; i++) {
+            const stepEl = steps[i - 1];
+            const field = stepEl.dataset.field;
+            
+            if (!answers.hasOwnProperty(field)) {
+              const defaultValue = stepEl.querySelector('.wizard-btn')?.dataset.value || '0';
+              answers[field] = defaultValue;
+            }
+          }
+          
+          // Submit the form
+          submitSymptoms();
+        });
+        
+        function navigateToStep(stepNum, isGoingBack = false) {
+          if (!isGoingBack) {
+            stepHistory.push(currentStep);
+          }
+          
+          currentStep = stepNum;
+          
+          // Check if we should skip next step based on condition
+          const nextStep = steps.find(s => parseInt(s.dataset.step) === currentStep);
+          if (nextStep && nextStep.dataset.condition) {
+            const conditionField = nextStep.dataset.condition;
+            const conditionValue = nextStep.dataset.conditionValue;
+            
+            if (answers[conditionField] !== conditionValue) {
+              // Skip this step and move to next
+              answers[nextStep.dataset.field] = '0';
+              return navigateToStep(currentStep + 1);
+            }
+          }
+          
+          if (currentStep <= totalSteps) {
+            showStep(currentStep);
+          } else {
+            // All steps completed, submit the form
+            submitSymptoms();
+          }
+        }
+        
+        function showStep(stepNum) {
+          // Hide all steps
+          steps.forEach(step => {
+            step.style.display = 'none';
+          });
+          
+          // Show current step
+          const currentStepEl = steps.find(s => parseInt(s.dataset.step) === stepNum);
+          if (currentStepEl) {
+            currentStepEl.style.display = 'block';
+          }
+          
+          // Update progress
+          const progress = ((stepNum - 1) / totalSteps) * 100;
+          progressBar.style.width = `${progress}%`;
+          currentStepText.innerHTML = `<i class="fas fa-question-circle"></i> प्रश्न ${stepNum}/${totalSteps}`;
+          progressPercent.textContent = `${Math.round(progress)}%`;
+          
+          // Update navigation buttons
+          backBtn.style.visibility = stepHistory.length > 0 ? 'visible' : 'hidden';
+          skipBtn.innerHTML = stepNum === totalSteps ? 
+            `<i class="fas fa-check"></i> समाप्त करें` : 
+            `<i class="fas fa-forward"></i> अभी छोड़ें`;
+        }
+        
+        function submitSymptoms() {
+          // Create form data
+          const formData = new FormData();
+          
+          // Map answers to form fields
+          formData.append('Temperature', answers['Temperature'] || '98.6');
+          formData.append('Cough', answers['Cough'] === '1' ? (answers['CoughType'] || '1') : '0');
+          formData.append('Fatigue', answers['Fatigue'] || '0');
+          formData.append('Common_Cold', answers['Common_Cold'] || '0');
+          formData.append('Difficulty_in_Breathing', answers['Difficulty_in_Breathing'] || '0');
+          formData.append('Age', answers['Age'] || '30');
+          formData.append('Gender', answers['Gender'] || 'Male');
+          formData.append('Blood_Pressure', answers['Blood_Pressure'] || 'Normal');
+          formData.append('Cholesterol_Level', answers['Cholesterol_Level'] || 'Normal');
+          formData.append('Bloating', answers['Bloating'] || '0');
+          
+          // Hide wizard and show loading
+          wizard.style.display = 'none';
+          symptomResult.style.display = 'block';
+          symptomResult.innerHTML = `
+            <div style="display: flex; justify-content: center; align-items: center;">
+              <div class="loading"></div>
+              विश्लेषण किया जा रहा है...
+            </div>
+          `;
+          
+          // Submit to server
+          fetch("/predict", {
+            method: "POST",
+            body: formData,
+          })
+          .then(response => {
+            if (!response.ok) {
+              throw new Error('Network response was not ok');
+            }
+            return response.json();
+          })
+          .then(data => {
+            if (data.error) {
+              symptomResult.innerHTML = `त्रुटि: ${data.error}`;
+            } else {
+              symptomResult.innerHTML = 
+                `<i class="fas fa-diagnoses"></i> लक्षणों से अनुमान: <strong>${data.prediction}</strong> <br> 
+                 <i class="fas fa-chart-line"></i> आत्मविश्वास: ${data.confidence.toFixed(2)}%`;
+              
+              // Show image upload section
+              imageUploadSection.style.display = "block";
+            }
+          })
+          .catch(error => {
+            console.error("Error:", error);
+            symptomResult.innerHTML = `त्रुटि: सर्वर से जुड़ने में समस्या`;
+          });
+        }
+      }
+      
+      function handleImageUpload(e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+        const resultDiv = document.getElementById('image-result');
+        
+        resultDiv.style.display = 'block';
+        resultDiv.innerHTML = `
+          <div style="display: flex; justify-content: center; align-items: center;">
+            <div class="loading"></div>
+            छवि विश्लेषण किया जा रहा है...
+          </div>
+        `;
+        
+        fetch("/predict_image", {
+          method: "POST",
+          body: formData,
+        })
+        .then(response => response.json())
+        .then(data => {
+          if (data.error) {
+            resultDiv.innerHTML = `त्रुटि: ${data.error}`;
+          } else {
+            resultDiv.innerHTML = 
+              `<i class="fas fa-image"></i> छवि से अनुमान: <strong>${data.prediction}</strong> <br> 
+               <i class="fas fa-chart-pie"></i> आत्मविश्वास: ${data.confidence.toFixed(2)}%`;
+            
+            // Show case submission form
+            caseSubmission.style.display = "block";
+            
+            // Scroll to case submission form
+            caseSubmission.scrollIntoView({ behavior: 'smooth' });
+          }
+        })
+        .catch(error => {
+          console.error("Error:", error);
+          resultDiv.innerHTML = `त्रुटि: सर्वर से जुड़ने में समस्या`;
+        });
+      }
+      
+      function handleCaseSubmission(e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+        const resultDiv = document.getElementById('submission-result');
+        
+        resultDiv.style.display = 'block';
+        resultDiv.innerHTML = `
+          <div style="display: flex; justify-content: center; align-items: center;">
+            <div class="loading"></div>
+            सबमिट किया जा रहा है...
+          </div>
+        `;
+        
+        fetch("/submit_case", {
+          method: "POST",
+          body: formData,
+        })
+        .then(response => response.json())
+        .then(data => {
+          if (data.error) {
+            resultDiv.innerHTML = `त्रुटि: ${data.error}`;
+          } else {
+            resultDiv.innerHTML = 
+              `<i class="fas fa-check-circle" style="color: #2ecc71; font-size: 24px;"></i> केस सफलतापूर्वक भेजा गया! <br> 
+               <i class="fas fa-id-card"></i> केस ID: ${data.case_id}`;
+            
+            // Reload page after 3 seconds
+            setTimeout(() => {
+              window.location.reload();
+            }, 3000);
+          }
+        })
+        .catch(error => {
+          console.error("Error:", error);
+          resultDiv.innerHTML = `त्रुटि: सर्वर से जुड़ने में समस्या`;
+        });
+      }
+    });
+  </script>
+</body>
+</html>

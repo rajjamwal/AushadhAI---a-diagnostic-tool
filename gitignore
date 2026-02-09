@@ -1,0 +1,28 @@
+# ======================
+# Machine Learning
+# ======================
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Encoders / scalers
+*.pkl
+
+# Datasets
+*.csv
+
+# Runtime data
+uploads/
+cases/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
